@@ -1,4 +1,31 @@
-# Equity and Inclusive Growth Indicators Analysis
+# Two regions, one average: who is left behind?
+
+**Income and education across the Richmond region, by place and by community.**
+
+![A region imagined as a stitched quilt](assets/cover.jpg)
+
+## Why it exists
+
+Nine local governments share roads, jobs and housing pressure. Averages hide the communities that growth has passed by.
+
+## How it works
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/step-1.jpg" alt=""><br><b>1. Gather</b><br>Census data for the whole region.</td>
+    <td width="50%" valign="top"><img src="assets/step-2.jpg" alt=""><br><b>2. Model</b><br>Income and education, down to census tract.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/step-3.jpg" alt=""><br><b>3. Compare</b><br>Communities and peer regions side by side.</td>
+    <td width="50%" valign="top"><img src="assets/step-4.jpg" alt=""><br><b>4. Share</b><br>Maps and charts any official can read.</td>
+  </tr>
+</table>
+
+## What it changes
+
+Discussions can start from the gaps between communities. The data sources and method are below.
+
+---
 
 ## Project Overview
 
@@ -97,3 +124,7 @@ For detailed visualizations, view here: [Project Stress Indicators Plots](https:
 
 
 
+
+---
+
+Pictures are AI-generated illustrations. More work, with tools you can try yourself: [planwithdata.github.io](https://planwithdata.github.io)
