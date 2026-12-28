@@ -1,4 +1,4 @@
-# Two regions, one average: who is left behind?
+# Seeing past the regional average
 
 **Income and education across the Richmond region, by place and by community.**
 
@@ -6,7 +6,7 @@
 
 ## Why it exists
 
-Nine local governments share roads, jobs and housing pressure. Averages hide the communities that growth has passed by.
+Nine local governments share roads, jobs and housing pressure. Averages alone do not show how different its communities are.
 
 ## How it works
 
